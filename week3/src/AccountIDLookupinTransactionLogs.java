@@ -19,7 +19,6 @@ public class AccountIDLookupinTransactionLogs {
         System.out.println("Comparisons: " + comparisons);
         return -1;
     }
-
     // 🔹 Linear Search (Last Occurrence)
     public static int linearLast(String[] arr, String target) {
         int comparisons = 0;

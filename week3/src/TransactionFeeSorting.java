@@ -42,11 +42,9 @@ public class TransactionFeeSorting {
             // Early termination
             if (!swapped) break;
         }
-
         System.out.println("Bubble Sort Result: " + list);
         System.out.println("Passes: " + passes + ", Swaps: " + swaps);
     }
-
     // Insertion Sort (by fee + timestamp)
     public static void insertionSort(List<Transaction> list) {
         int n = list.size();

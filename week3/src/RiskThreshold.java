@@ -23,7 +23,6 @@ public class RiskThreshold {
         System.out.println("Comparisons: " + comparisons);
     }
 
-    // 🔹 Binary Search Floor & Ceiling
     public static void binaryFloorCeil(int[] arr, int target) {
         int low = 0, high = arr.length - 1;
         int floor = -1, ceil = -1;

@@ -85,7 +85,7 @@ public class ClientRisk {
                 new Client("clientB", 50, 3000)
         };
 
-        // Bubble Sort (ASC)
+
         Client[] bubbleArr = clients.clone();
         bubbleSort(bubbleArr);
 

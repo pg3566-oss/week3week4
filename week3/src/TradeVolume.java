@@ -136,7 +136,6 @@ public class TradeVolume {
                 new Trade("t1", 100),
                 new Trade("t2", 300)
         };
-
         Trade[] afternoon = {
                 new Trade("t3", 200),
                 new Trade("t4", 400)

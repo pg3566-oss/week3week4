@@ -28,7 +28,6 @@ public class PortfolioReturn {
             merge(arr, left, mid, right);
         }
     }
-
     private static void merge(Asset[] arr, int left, int mid, int right) {
         int n1 = mid - left + 1;
         int n2 = right - mid;
